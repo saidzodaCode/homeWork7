@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+body{
+    background-color: black;
+    color: white;
+    font-family: 'Roboto Flex', sans-serif;
+
+}
+
+@font-face {
+  font-family: 'Roboto Flex';
+  src: url('./fonts/myfont.woff2') format('woff2');
+}
